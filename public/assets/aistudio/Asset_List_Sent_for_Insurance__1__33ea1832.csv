@@ -1,0 +1,109 @@
+AssetTag;SerialNumber;ModelName;Brand;Category;Value;PurchaseCost;Department;Company;AssignedTo;Status
+;CR707H2;Latitude 5480;Dell;Laptop;5600.0;14000.0;production;PIMMS ; Kenneth tladi;Active
+;J8PCVD2;Latitude E5470;Dell;Laptop;3500;12000.0;;;?;Active
+;PC0KJLLJ;20FM - T460 Laptop (ThinkPad);Lenovo;Laptop;5000;13000.0;;;?;Active
+;3J00LR3;Latitude 5430;Dell;Laptop;8000.0;20000.0;Toolroom;pimms;adrian engelbrecht;Active
+;FB402819;Dell Latitude 7420 Core i7 - 11th Gen 14 ;Dell;Laptop;6500;8000;Supply Chain;Stanton;Adrian Kleyn;Active
+AT060190;5CG8310JS3;HP EliteBook 840 G3;HP;Laptop;5000.0;12000.0;Production;PIMMS Group;Alex Mulelu;Active
+AT057909;5CD1144KLQ;HP PB650G8 i5-1145G7 15 16GB/256 PC;HP;Laptop;5000.0;12000.0;Sales;PIMMS Group;Alice Mabuza;Active
+AT050416;7SZXQ93;Latitude 5520;Dell;Laptop;6500.0;20000.0;Sales;PIMMS Group;Alice Mabuza;Active
+AT037864;5CG7463Y3P;HP EliteBook 840 G3;HP;Laptop;4000;13000.0;Reception;PIMMS Group;Bongani Mahlangu;Active
+AT056814;CL007243;Latitude 5520;Dell;Laptop;4000.0;10000.0;Sales;PIMMS CT;Colette Estie;Not Active
+;CN-0FM9H3-BOZZ00-59B-OV6E;SE2426H;Dell;Monitor;1800;3500.0;HR Manager;PIMMS Group;Corlecia van der Merwe;Active
+AT050503;C17LFG3;Dell Latitude 5520;Dell;Laptop;6500.0;20000.0;Finance;Stanton;Dapheny Mafa;Active
+AT048745;CN03GJ21-74261-64D-3JGL-A00;SE2426H;Dell;Monitor;1800;3500.0;Finance;Stanton;Dapheny Mafa;Active
+AT058221;E91FA5AE-ED34-454C-B679-4F7E33E99278;Latitude 5520;Dell;Laptop;6000;8000;Sales;PIMMS Group;Darren Cloete;Active
+;008SACZ0A955;Custom Gaming PC;MSI / Custom Build;Desktop;24000;35000.0;Design & Development;Stanton Development;David Stievenart;Active
+;008SAGY0A935;SE2426H;Dell;Monitor;1800;3000.0;Design & Development;Stanton Development;David Stievenart;Active
+AT050353;8TNSQ93;Dell Latitude 5520;Dell;Laptop;7000;20000.0;Finance;PIMMS Group;Debbie Bloem;Active
+;CN-OTP7H7-TV100-159-1TPB-A13;SE2426H;Dell;Monitor;1800;3500.0;Finance;PIMMS Group;Debbie Bloem;Active
+AT040998;5J9QBH2;Dell Latitude 5480;Dell;Laptop;5000;14000.0;Human Resources;PIMMS Group;Deciah Sagisho;Active
+;CN-02XT76-FCC00-774-CHGI-A01;SE2426H;Dell;Monitor;1800;3500.0;Human Resources;PIMMS Group;Deciah Sagisho;Active
+AT049208;CN-93322QDC;SE2426H;Dell;Monitor;1800;3500.0;SHEQ;PIMMS Group;Dennis Nkuna;Active
+AT040974;FQPZ6H2;Dell Latitude 5480;Dell;Laptop;5000;14000.0;SHEQ;PIMMS Group;Dennis Nkuna;Active
+;5CD3360Y88;HP EliteBook 650 G10 Notebook PC;HP;Laptop;8500.0;18000.0;Toolroom;PIMMS CT;Donovan Adams;Active
+;Custom PC;Lenovo Think Centre M Series;Lenovo;PC;4000.0;10000.0;Toolroom;PIMMS CT;Donovan Adams;Active
+;VNA0AFVZ;ThinkVision T2254p 22inch LED - Type 60CC;Lenovo;Monitor;1000;2000;Toolroom;PIMMS CT;Donovan Adams;Active
+AT038838;5CG8245L61;HP EliteBook 840 G3;HP;Laptop;5000.0;12000.0;Assembly Stores;PIMMS Group;Earl Letseleha;Active
+;NDF4HMCZ400828J;SE2426H;Dell;Monitor;1800;3000.0;Assembly Stores;PIMMS Group;Earl Letseleha;Active
+AT055669;71H32F3;Latitude 5420;Unknown;Laptop;5000;10000.0;Executive;PMG;Executive Pool;Active
+;STHH8G6G3;Latitude;Dell;Laptop;5000.0;14000.0;Sales;Stanton;Gary Arenson;Active
+;008SAUW0B038;24GL600F;LG;Monitor;1500;3000;Toolroom;PIMMS Group;General;Active
+;0DD3F3DC-DA59-4868-9DC7-CE8CD7460F62;MS-7E25;Custom;PC;10000;18000;Toolroom;PIMMS Group;General;Active
+;3D0C86EC-ED43-45B6-996D-850DA3789CDB;MS-7E25;Custom;PC;10000;18000;Toolroom;PIMMS Group;General;Active
+;CN-0VH3C6-FCC00-65U-A8EX-A01;SE2426H;Dell;Monitor;1500;3000;Toolroom;PIMMS Group;General;Active
+;CN-0WXV53-WSL00-17T-JD1W-A00;SE2426H;Dell;Monitor;1800;3500.0;Supply Chain;PIMMS Group;Greg Pillay;Active
+;CN-0WXV53-WSL00-26E-ACCW-A01;SE2426H;Dell;Monitor;1800;3500.0;Design & Development;Stanton Development;Harold Smook;Active
+;F2X3K-4N9WC-CQDC3-J33QB-CWF9F;Custom Gaming PC;MSI / Custom Build;Desktop;24000;35000.0;Design & Development;Stanton Development;Harold Smook;Active
+;1H844808BC;HP ProBook 460 G11 ;HP;Laptop;4000.0;10000.0;PIMMS CT;PIMMS CT;Heinrich Kotze;Active
+;PF3KZXNZ;82H8 - ideapad 3-15ITL6 Laptop;Lenovo;Laptop;6000.0;15000.0;Factory Manager;PIMMS Group;Hendrik Van Wyk;Active
+;808SAZN0A805;SE2426H;Dell;Monitor;1800;3000.0;Graphic Design;Stanton;Holly Evers;Active
+;D9LPMHGWH2;apple;mac;Laptop;19000;24000.0;Graphic Design;Stanton;Holly Evers;Active
+AT057522;5CD132DFQR;HP ProBook 640 G8 Notebook PC;HP;Laptop;7000.0;15000.0;Digital;PMG;Jaco Geldenhuys;Active
+;5CD421JX8G;HP EliteBook 650 G10 Notebook PC;HP;Laptop;7000.0;15000.0;Management;PIMMS CT;James;Active
+;ZV0A1923006641;243V5Q;Philips;Monitor;1800;3500.0;Management;PIMMS CT;James;Active
+;WL0F21X6M5;Mac;Apple;Laptop;15000;20000;Marketing;Stanton;kate;Active
+;CN-0V77PY-FCC00-58I-DKNX-A01;SE2426H;Dell;Monitor;1800;3500.0;Development;Stanton;Kealeboga Mothobi;Active
+AT037554;2TK7110122;HP ProBook 640 G2;HP;Laptop;3500;10000.0;Supply Chain;PIMMS Group;Khanyisile Magenu;Returned
+;CN-07CXPR-FCC00-9BP-CKCB-A09;SE2426H;Dell;Monitor;1800;3500.0;Supply Chain;PIMMS Group;Khanyisile Magenu;Active
+;CN-0TP7H7-TV100-09E-0MMB-A11;SE2426H;Dell;Monitor;1800;3500.0;Supply Chain;PIMMS Group;Lesiba Latakgomo;Active
+;M9NXCX002707367;P1511CJ Notebook;Asus;Laptop;4500;10000.0;Supply Chain;PIMMS Group;Lesiba Latakgomo;Active
+;PF1W68AE;20Q6 - L490 (type 20Q5, 20Q6) ThinkPad;Lenovo;Laptop;5500.0;14000.0;Supply Chain;PIMMS Group;Lisbeth Makgope;Active
+;505TC33;Inspiron 3593;Dell;Laptop;4000.0;12000.0;Design & Development;Stanton Development;Louis Alberts;Active
+;853A3EDB-CD5D-48EB-8066-8D44704E9AFC;Custom Gaming PC;MSI / Custom Build;Desktop;24000;35000.0;Design & Development;Stanton Development;Louis Alberts;Active
+;CM23H9NS510922L;SE2426H;Dell;Monitor;1800;3000.0;Finance;PIMMS Group;Madelyn Botha;Active
+;PF4LW6HC;82QD - IdeaPad 1 15IAU7 Laptop;Lenovo;Laptop;6000.0;10000;;;Madelyn Botha;Active
+AT041086;1BV37H2;Latitude 5480/5488;Dell;Laptop;5000;13000.0;Safety Officer;PIMMS Group;Mawande Khuzwayo;Active
+;5CG829610T;HP EliteBook 840 G3;HP;Laptop;3500.0;8000;;PIMMS JHB;Mawande Khuzwayo;Active
+;CN-0TP7H7-TV100-158-1A8B-A13;SE2426H;Dell;Monitor;1800;3500.0;Safety Officer;PIMMS Group;Mawande Khuzwayo;Active
+AT057851;5CD224C3FG;HP ProBook 640 G8 Notebook PC;HP;Laptop;7000.0;15000.0;SHEQ ;PIMMS CT;Monique;Active
+;FVFWRJHBHV22;Macbook pro;Apple;Laptop;16000;20000.0;Junior Chief of Staff;PMG;Morgan kirman;Active
+AT040262;7TPZKC2;Dell Latitude E5470;Dell;Laptop;3500;12000.0;Production;PIMMS Group;Mzwandile Sibisi;Active
+;5CD52171S8;HP 250 G10 Notebook PC;HP;Laptop;8000.0;16000.0;;Pimms;Nelisiwe Maseko;Active
+AT049385;CN-03GJ21-74261-71C-199L-A00;SE2426H;Dell;Monitor;1800;3500.0;SHEQ;PIMMS Group;Nelisiwe Maseko;Active
+AT050483;3MBZC33;Dell Vostro 3590;Dell;Laptop;4000.0;14000.0;Design & Development;Stanton Development;Nicholas Tsapa;Active
+AT048502;CN-OGXDTF74445-66H-6285;SE2426H;Dell;Monitor;1800;3500.0;Design & Development;Stanton Development;Nicholas Tsapa;Active
+;CN-0XXCGP-TV200-185-0Q0V-A00;SE2426H;Dell;Monitor;1800;3500.0;Design & Development;Stanton Development;Nicky Lemmer;Active
+;HE9P0DC;Custom Gaming PC;MSI / Custom Build;Desktop;24000;35000.0;Design & Development;Stanton Development;Nicky Lemmer;Active
+;3RNNMV2;Latitude 5590;Dell;Laptop;5500.0;17000.0;;PIMMS JHB;Nkarabetse Matsane;Active
+;9DNFN32;Latitude E5550;Dell;Laptop;4000;10000.0;SHEC;PIMMS Group;Nkarebetse Matsane;Active
+;CN-0V77PY-FCC00-58E-E82X-A01;SE2426H;Dell;Monitor;1800;3500.0;SHEQ;PIMMS Group;Nomthandazo Ntshibande;Active
+;C9V75AA C9V75AS C9V75AT;SE2426H;Dell;Monitor;1800;3500.0;Supply Chain;PIMMS Group;Nonzuzo Hlangawane;Active
+AT050650;GS6WKG3;Latitude 5520;Dell;Laptop;5000;10000.0;Supply Chain;PIMMS Group;Nonzuzo Hlangawane;Active
+;ETLHX0D019948067F58507;SE2426H;Dell;Monitor;1800;3500.0;Supply Chain;PIMMS Group;Odwa;Active
+;G08LFG3;Latitude 5520;Dell;Laptop;6500.0;20000.0;Maitnenance;PIMMS Group;Piet Mapfumo;Active
+;CN-0FM9H3-BOZZ00-59B-114E;SE2426H;Dell;Monitor;1800;3500.0;Finance;PIMMS Group;Precious Mothoa;Active
+;FC8BD72;Latitude E5550;Dell;Laptop;4000;10000.0;Finance;PIMMS Group;Precious Mothoa;Active
+;CN-05VRK7-74445-286-A3VS;SE2426H;Dell;Monitor;1800;3500.0;Commercial Director;PMG;Quentin Du Preez;Active
+;PF5YRY0S;83K1 - IdeaPad Slim 3 15IRH10 ;Lenovo;Laptop;6000.0;12000;;;Quentin du prez;Active
+AT041055;2JDQMH2;Dell Latitude 5480;Dell;Laptop;4500.0;14000.0;Human Resources;PIMMS Group;Rebaone Manthlasi;Active
+;ETLX0D019950072CCE8507;SE2426H;Dell;Monitor;1800;3500.0;Human Resources;PIMMS Group;Rebaone Manthlasi;Active
+;ST:10LB7D3;Latitude;Dell;Laptop;5000.0;14000.0;Sales;Stanton;Rian van der Merwe;Active
+AT041129;7JG2RN2;Dell Latitude 5480;Dell;Laptop;4500.0;14000.0;Inventory Clerk;PIMMS Group;Sharon Mathibe;Active
+;CN-0WXV53-WSL00-26E-ACCW-A01;SE2426H;Dell;Monitor;1800;3500.0;Inventory Clerk;PIMMS Group;Sharon Mathibe;Active
+AT050494;A1C5B06C-41F6-485E-B03C;Latitude 5520;Dell;Laptop;4000.0;10000.0;Supply Chain;Stanton;Siyabonga Khulu;Active
+;CN-04TYD5-FCC00-O;SE2426H;Dell;Monitor;1800;3500.0;Supply Chain;PIMMS Group;Siyabonga Khulu;Active
+AT050309;GGLQHG3;Dell Latitude 5520;Dell;Laptop;6500.0;20000.0;IT;PMG;Siyabonga Mahlangu;Active
+;LW9WN9NYQ2;Mach Book Pro;Mac;Laptop;29000;40000;CEO;PMG;Steven Stanley;Active
+;5CG6091243;HP EliteBook 840 G2;HP;Laptop;3000.0;12000.0;IT;PMG;Stoage;inActive
+;CYSQ6Y2;Latitude 5590;Dell;Laptop;4000.0;10000.0;IT;PIMMS Group;Storage;Active
+;V146GNB24040500347;V146GNB;Proline;Laptop;3500.0;8000.0;IT;PIMMS Group;Storage;Active
+;V146GNR24040503758;V146GNR;Proline;Laptop;2000;8000.0;IT;PIMMS Group;Storage;Active
+;ZV0A1815001061;203V5L;Philips;Monitor;1000;2000;-;PIMMS CT;Storage;Inactive
+;ZV0A1923006618;243V5Q;Philips;Monitor;1000;2000;-;PIMMS CT;Storage;Inactive
+;ZV0A1923006637;243V5Q;Dell;Monitor;1800;3000.0;-;PIMMS CT;Storage;Active
+;ZV0A1933003376;203V5L;Philips;Monitor;1000;2000;-;PIMMS CT;Storage;Inactive
+;ZV1A2133000630;203V5L;Philips;Monitor;1000;2000;-;PIMMS CT;Storage;Inactive
+AT044049;1PJ4NC2;Latitude E5470;Dell;Laptop;4500;13000.0;Supply Chain;PIMMS Group;Thando Ntsibande;Active
+;21JN00EGZA;21JN - E16 Gen 1 (Type 21JN, 21JQ) Laptop (ThinkPad) ;Lenovo;Laptop;6000.0;11000;Finance;PIMMS CT;Tina;Active
+;ZV0A1911009358;243V5Q;Philips;Monitor;1800;3500.0;Finance;PIMMS CT;Tina;Active
+AT057649;5CD209B3FQ;HP ProBook 640 G8 Notebook PC;HP;Laptop;7000.0;15000.0;Digital;PMG;Trevor Fitz;Active
+AT036459;5CG6360NN8;HP EliteBook 820 G3;HP;Laptop;5000.0;12000.0;Assembly;PIMMS Group;Tshifiwa ;Active
+AT038659;5CG7395M3L;HP EliteBook 840 G3;HP;Laptop;5000.0;12000.0;Supply Chain;PIMMS Group;Tumelo Seeri;Active
+;K0G41FQ1KF;Mac;Apple;Laptop;16000;22000;Executive;PMG;Vee stanley;Active
+AT050413;2RP8Q93;Latitude 5520;Dell;Laptop;4000.0;13000.0;Production;PIMMS Group;Victor Tshabalala;Active
+AT050443;CF8LFG3;Dell Latitude 5520;Dell;Laptop;6500.0;20000.0;Managing Director;PIMMS Group;Walt Coetzee;Active
+AT049413;CN-03G321-Q0C00-795-3GPS-A02;SE2426H;Dell;Monitor;1800;3500.0;Managing Director;PIMMS Group;Walt Coetzee;Active
+;5CG1018NCG;HP EliteBook 830 G7;HP;Laptop;5000.0;12000.0;Sales;Stanton;Wayne Dickerson;Active
+;5FVV3M2;Latitude E5470;Dell;Laptop;4000;10000;;PIMMS Group;Zanele Tshabalala;Active
+;456S654;Inspiron 15 3520;Dell;Laptop;5500;12000.0;;;;Active

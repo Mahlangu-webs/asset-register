@@ -1,0 +1,6 @@
+{
+  "name": "AssetLedger",
+  "description": "Multi-location hardware asset register with department categorization, real-time inventory synchronization, and automated location manager reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
